@@ -176,19 +176,6 @@ flowchart LR
 | Student | Student login | Submit a complaint, follow the status of their reports |
 | Admin | Admin login | Open the dashboard, track, filter, and resolve cases |
 
-<br />
-
-## Fastn Connectors
-
-Screenshots of the fastn side of the project.
-
-<p align="center">
-  <img src="TriageDesk/TD3.png" alt="Fastn connector screenshot 1" width="31%" />
-  <img src="TriageDesk/TD2.png" alt="Fastn connector screenshot 2" width="31%" />
-  <img src="TriageDesk/TD1.png" alt="Fastn connector screenshot 3" width="31%" />
-</p>
-
-<br />
 
 ## Documentation
 
