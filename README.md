@@ -182,7 +182,7 @@ flowchart LR
 | Document | Description |
 | --- | --- |
 | [Project README (PDF)](TriageDesk_README.pdf) | Printable project overview |
-| [Project Documentation (PDF)](TriageDesk_Document (1).pdf) | Full project documentation |
+| [Project Documentation (PDF)](TriageDesk_Document%20%281%29.pdf) | Full project documentation |
 
 <br />
 
