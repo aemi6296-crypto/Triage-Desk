@@ -351,3 +351,13 @@ Built on fastn's Platform Agent
   <br />
   <a href="https://github.com/aemi6296-crypto">@aemi6296-crypto</a> &nbsp;|&nbsp; <a href="https://github.com/imtisal-zainab-hashmi">@imtisal-zainab-hashmi</a>
 </p>
+
+<div align="center">
+
+**TriageDesk** &nbsp;/&nbsp; Report it. Route it. Resolved.
+<br />
+Built on fastn's Platform Agent &nbsp;/&nbsp; Team Dev.Dynamics
+
+<sub>Keep Fastn, Slack, and Google credentials out of source control. If a key or token is ever committed by mistake, rotate it immediately.</sub>
+
+</div>
