@@ -201,3 +201,11 @@ TriageDesk runs in demo mode: log in as a **Student** or **Admin** with any emai
 Built on fastn's Platform Agent
 
 </div>
+
+## Contributors
+
+<p align="center">
+  <img src="TriageDesk/contributors.svg" alt="Contributors: Aiman Ali and Syeda Imtisal Zainab Hashmi" width="100%" />
+  <br />
+  <a href="https://github.com/aemi6296-crypto">@aemi6296-crypto</a> &nbsp;|&nbsp; <a href="https://github.com/imtisal-zainab-hashmi">@imtisal-zainab-hashmi</a>
+</p>
